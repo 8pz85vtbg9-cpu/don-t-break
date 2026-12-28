@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>DON’T BREAK</title>
+<meta name="claude:search" content="DON’T BREAK: 3D-игра с физикой. Наклоняйте платформы и довезите стеклянный шар до финиша, не разбив. Вид сбоку.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon.png">
+</head><body>
+<canvas id="c"></canvas>
+<header><div id="hp"><i></i></div><button id="gear">Настройки</button></header>
+<section id="panel">
+  <h1>DON’T BREAK</h1>
+  <p id="msg">Доведите стеклянный шар до зелёной площадки. Ведите пальцем влево и вправо для наклона, коснитесь для подскока.</p>
+  <label>Чувствительность <input id="sens" type="range" min="0.4" max="2" step="0.1" value="1"></label>
+  <label><input id="gyro" type="checkbox"> Управлять наклоном iPhone</label>
+  <button id="calib">Откалибровать</button>
+  <button id="play">Играть</button>
+</section>
+<script type="module" src="/src/main.ts"></script>
+</body></html>
